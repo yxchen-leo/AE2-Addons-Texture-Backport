@@ -1,14 +1,20 @@
-# AE2 及附属材质移植
+# AE2 & Addons Texture Backport
 
 [English](README.md) | **简体中文**
 
-已发布 **1.2.8**：整理项目文件，完善可复现打包与资源完整性检查。见[更新说明](docs/releases/1.2.8.md)。
+[发布版本 v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) · `AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip`
+
+## 项目概述
 
 适用于 **Minecraft 1.20.1 / Forge** 的 AE2 及附属材质与 GUI 移植资源包。
 
-本仓库保存合并资源包的可编辑文件。GUI 主要来自 AE-Light-UI，量子计算机世界材质与效果结合 AE2LightMode，并包含部分高版本物品材质、模型与兼容修正。它不是全部高版本资源的完整移植，差异见各版本核对报告。
+已发布 **1.2.8**：整理项目文件，完善可复现打包与资源完整性检查。见[更新说明](docs/releases/1.2.8.md)。
 
-## 安装
+## 运行依赖
+
+适用于 Minecraft 1.20.1 Forge。材质需要对应的 AE2 模组提供物品和界面。升级前请核对配套版本。
+
+## 安装与升级
 
 1. 从 [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) 下载 ZIP，放入 `resourcepacks` 并启用。
 2. 同时安装 **AE2 Light UI Compat 1.2.8** JAR，放入 `mods`。
@@ -16,7 +22,21 @@
 
 v1.2.1 起由已安装模组提供 GuideME 手册；v1.2.2 仅为 ExpandedAE 的两张错误页面提供修正覆盖。mekmm 战利品修复位于配套 JAR 中，单独启用 ZIP 不会修改服务端战利品。单人游戏安装客户端 JAR 即可；独立服务器需安装 JAR 才能启用战利品修复。
 
-## 文件说明
+## 功能与兼容性
+
+本仓库保存合并资源包的可编辑文件。GUI 主要来自 AE-Light-UI，量子计算机世界材质与效果结合 AE2LightMode，并包含部分高版本物品材质、模型与兼容修正。它不是全部高版本资源的完整移植，差异见各版本核对报告。
+
+## 构建与验证
+
+运行 `python package.py --check`，检查文件清单及 SHA-256 来源记录、资源路径、JSON/元数据（包含重复键）、PNG 块校验和及压缩数据，不生成 ZIP。主动修改资源时，也应同步更新 `file-provenance.json` 及相应来源记录。
+
+使用 `python package.py --output ../.tmp/pack-check.zip` 生成核对用 ZIP，禁止输出到 `pack/` 内。打包先写临时 ZIP，验证成功后才替换目标；失败时保留已有 ZIP。旧版成品仍可从 GitHub Releases 获取。
+
+模型及界面引用核对范围见 [2026-11-19 完整性检查](docs/project-integrity.md)。部分引用由已安装模组及 Forge 提供，仅检查独立文件不能证明兼容所有附属版本。
+
+历史支持范围见 [1.1.2 核对报告](docs/1.1.2-完整核对.md)，v1.2.1 静态核对见 [核对记录](docs/verification/1.2.1/validation.json)。编译和静态核对不代表游戏内画面验收，具体范围见各版本说明。
+
+## 项目结构与文档
 
 - `pack/`：可编辑资源包，包含署名和许可文件。
 - [pack/CREDITS.txt](pack/CREDITS.txt)：唯一维护的完整来源与修改历史；旧命名空间自 1.0.3 起改为 `ae2lightuicompat`。
@@ -27,17 +47,7 @@ v1.2.1 起由已安装模组提供 GuideME 手册；v1.2.2 仅为 ExpandedAE 的
 
 ZIP 只包含 `pack/` 中的内容。`dist/`、日志和编辑器缓存属于本地产物，不提交到 Git。本地保留当前版本 ZIP，旧成品可从 GitHub Releases 下载。根目录 `CREDITS.txt` 指向资源包内完整的署名文件。
 
-## 维护与检查
-
-运行 `python package.py --check`，检查文件清单及 SHA-256 来源记录、资源路径、JSON/元数据（包含重复键）、PNG 块校验和及压缩数据，不生成 ZIP。主动修改资源时，也应同步更新 `file-provenance.json` 及相应来源记录。
-
-使用 `python package.py --output ../.tmp/pack-check.zip` 生成核对用 ZIP，禁止输出到 `pack/` 内。打包先写临时 ZIP，验证成功后才替换目标；失败时保留已有 ZIP。旧版成品仍可从 GitHub Releases 获取。
-
-模型及界面引用核对范围见 [2026-11-19 完整性检查](docs/project-integrity.md)。部分引用由已安装模组及 Forge 提供，仅检查独立文件不能证明兼容所有附属版本。
-
-历史支持范围见 [1.1.2 核对报告](docs/1.1.2-完整核对.md)，v1.2.1 静态核对见 [核对记录](docs/verification/1.2.1/validation.json)。编译和静态核对不代表游戏内画面验收，具体范围见各版本说明。
-
-## 许可与公开分发
+## 许可与署名
 
 **尚未完成全部第三方素材的公开再分发许可核对**。来源包 AE2LightMode-1.20.1-V1.0.6 未附明确授权声明，其他来源也需按文件核对。详情见 [许可记录](docs/许可核对.md)。
 
