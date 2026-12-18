@@ -11,7 +11,7 @@
 - [1.1.3-资源清理](1.1.3-资源清理.md)
 - [1.2.1-compatibility](1.2.1-compatibility.md)
 - [1.2.6-GUI-audit](1.2.6-GUI-audit.md)
-- [使用说明](使用说明.md)
+- [Install 1.2.8](../README.md#installation-and-upgrades) · [Early 1.0.x notes in Chinese](使用说明.md)
 - [核对报告-v1.0.2](核对报告-v1.0.2.md)
 - [许可核对](许可核对.md)
 

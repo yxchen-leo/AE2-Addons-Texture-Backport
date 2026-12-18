@@ -17,7 +17,7 @@ Minecraft 1.20.1 on Forge. Install the relevant AE2 mods for the textures you us
 ## Installation and upgrades
 
 1. Download the ZIP from [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8), place it in `resourcepacks` and enable it.
-2. Install **AE2 Light UI Compat 1.2.8** in `mods`.
+2. Download [AE2 Light UI Compat 1.2.8](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8) and place its JAR in `mods`.
 3. Remove the previous JAR, disable older merged packs and both source packs, and restart the client.
 
 Since v1.2.1, installed mods supply their own GuideME pages. v1.2.2 adds only two targeted ExpandedAE page corrections. The optional mekmm loot fix is in the companion JAR; this ZIP alone does not change server loot. Single-player uses the client installation. Install the JAR on dedicated servers to enable that loot fix there.
@@ -49,6 +49,6 @@ Only `pack/` is included in the ZIP. `dist/`, logs and editor caches are local o
 
 ## License and credits
 
-**Public redistribution permissions for all third-party assets have not been fully verified.** AE2LightMode-1.20.1-V1.0.6 did not include an explicit permission statement; other sources also require per-file review. See the [license review](docs/许可核对.md).
+The repository and its releases are public. Review of third-party redistribution permissions is still open, including the assets from AE2LightMode-1.20.1-V1.0.6. Public access alone does not establish permission to redistribute these assets. See the [source-by-source review](docs/许可核对.md).
 
-Assets retain their original licenses. The companion mod's MIT license does not cover this pack. Attribution and private hosting do not establish redistribution permission. This unofficial backport does not imply endorsement by AE2 or addon authors.
+The original licenses and credits apply to each asset. The companion mod’s MIT license covers its code only. This is an unofficial backport.

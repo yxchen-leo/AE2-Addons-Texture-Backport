@@ -17,7 +17,7 @@
 ## 安装与升级
 
 1. 从 [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) 下载 ZIP，放入 `resourcepacks` 并启用。
-2. 同时安装 **AE2 Light UI Compat 1.2.8** JAR，放入 `mods`。
+2. 从 [AE2 Light UI Compat 1.2.8](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8) 下载配套 JAR，放入 `mods`。
 3. 移除旧版 JAR，停用旧版合并包及两个来源包，重启客户端。
 
 v1.2.1 起由已安装模组提供 GuideME 手册；v1.2.2 仅为 ExpandedAE 的两张错误页面提供修正覆盖。mekmm 战利品修复位于配套 JAR 中，单独启用 ZIP 不会修改服务端战利品。单人游戏安装客户端 JAR 即可；独立服务器需安装 JAR 才能启用战利品修复。
@@ -49,6 +49,6 @@ ZIP 只包含 `pack/` 中的内容。`dist/`、日志和编辑器缓存属于本
 
 ## 许可与署名
 
-**尚未完成全部第三方素材的公开再分发许可核对**。来源包 AE2LightMode-1.20.1-V1.0.6 未附明确授权声明，其他来源也需按文件核对。详情见 [许可记录](docs/许可核对.md)。
+仓库和发布页均公开可见。第三方素材的再分发许可仍在核对中，其中包括 AE2LightMode-1.20.1-V1.0.6 的素材。公开可下载不代表已取得再分发授权。详见[逐项核对记录](docs/许可核对.md)。
 
-素材保留原作者许可；适配模组的 MIT 许可不覆盖本资源包。署名或仓库私有均不等于获得再分发授权。本项目为非官方兼容移植，不代表 AE2 或附属作者认可。
+素材沿用各自的许可和署名。配套模组的 MIT 许可仅适用于其代码。本项目为非官方兼容移植。
