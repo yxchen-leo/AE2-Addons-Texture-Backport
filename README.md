@@ -2,7 +2,10 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[Release v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) · `AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip`
+[![AE2 & Addons Texture Backport release v1.2.8](https://img.shields.io/badge/Release-v1.2.8-c34b14?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8 "AE2 & Addons Texture Backport release v1.2.8")
+[![Download AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip](https://img.shields.io/badge/Download-ZIP-08785d?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/download/v1.2.8/AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip "Download AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip")
+[![Requirements for Minecraft 1.20.1 Forge](https://img.shields.io/badge/Minecraft-1.20.1_Forge-22699a?style=flat-square)](#requirements "Requirements for Minecraft 1.20.1 Forge")
+[![Companion release · AE2 Light UI Compat v1.2.8](https://img.shields.io/badge/UI_Compat-v1.2.8-6953aa?style=flat-square)](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8 "Companion release · AE2 Light UI Compat v1.2.8")
 
 ## Overview
 
@@ -16,7 +19,7 @@ Minecraft 1.20.1 on Forge. Install the relevant AE2 mods for the textures you us
 
 ## Installation and upgrades
 
-1. Download the ZIP from [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8), place it in `resourcepacks` and enable it.
+1. Download `AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip` from [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8), place it in `resourcepacks` and enable it.
 2. Download [AE2 Light UI Compat 1.2.8](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8) and place its JAR in `mods`.
 3. Remove the previous JAR, disable older merged packs and both source packs, and restart the client.
 
@@ -27,6 +30,10 @@ Since v1.2.1, installed mods supply their own GuideME pages. v1.2.2 adds only tw
 This repository contains the editable merged resource pack. Interfaces mainly come from AE-Light-UI; quantum computer world textures and effects incorporate AE2LightMode, with selected newer item textures, models and compatibility fixes. This is not a complete backport of every newer resource. See the version-specific audit reports for differences.
 
 ## Build and verification
+
+[![Documentation index](https://img.shields.io/badge/Docs-Index-236886?style=flat-square)](docs/README.md "Documentation index")
+[![How the pack is checked](https://img.shields.io/badge/Docs-Integrity-236886?style=flat-square)](docs/project-integrity.md "How the pack is checked")
+[![Issues and bug reports](https://img.shields.io/badge/GitHub-Issues-565f72?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/issues "Issues and bug reports")
 
 Run `python package.py --check` to check the file inventory and SHA-256 provenance, resource paths, JSON/metadata (including duplicate keys), and PNG chunk checksums and compressed data without producing an archive. When deliberately editing resources, update `file-provenance.json` and the relevant source records as well.
 
@@ -48,6 +55,9 @@ See the [1.1.2 support audit](docs/1.1.2-完整核对.md) and [1.2.1 static repo
 Only `pack/` is included in the ZIP. `dist/`, logs and editor caches are local outputs and are not tracked. Keep the current release ZIP locally; older builds can be downloaded from GitHub Releases. The root `CREDITS.txt` points to the complete attribution bundled in the pack.
 
 ## License and credits
+
+[![Redistribution · Under review](https://img.shields.io/badge/Redistribution-Under_review-966300?style=flat-square)](docs/许可核对.md "Redistribution · Under review")
+[![Credits · Sources](https://img.shields.io/badge/Credits-Sources-236886?style=flat-square)](pack/CREDITS.txt "Credits · Sources")
 
 The repository and its releases are public. Review of third-party redistribution permissions is still open, including the assets from AE2LightMode-1.20.1-V1.0.6. Public access alone does not establish permission to redistribute these assets. See the [source-by-source review](docs/许可核对.md).
 

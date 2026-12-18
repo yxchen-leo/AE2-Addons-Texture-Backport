@@ -2,7 +2,10 @@
 
 [English](README.md) | **简体中文**
 
-[发布版本 v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) · `AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip`
+[![AE2 & Addons Texture Backport 发布说明 v1.2.8](https://img.shields.io/badge/Release-v1.2.8-c34b14?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8 "AE2 & Addons Texture Backport 发布说明 v1.2.8")
+[![下载 AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip](https://img.shields.io/badge/Download-ZIP-08785d?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/download/v1.2.8/AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip "下载 AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip")
+[![Minecraft 1.20.1 Forge 运行条件](https://img.shields.io/badge/Minecraft-1.20.1_Forge-22699a?style=flat-square)](#运行依赖 "Minecraft 1.20.1 Forge 运行条件")
+[![配套版本 · AE2 Light UI Compat v1.2.8](https://img.shields.io/badge/UI_Compat-v1.2.8-6953aa?style=flat-square)](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8 "配套版本 · AE2 Light UI Compat v1.2.8")
 
 ## 项目概述
 
@@ -16,7 +19,7 @@
 
 ## 安装与升级
 
-1. 从 [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) 下载 ZIP，放入 `resourcepacks` 并启用。
+1. 从 [v1.2.8](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/releases/tag/v1.2.8) 下载 `AE2-Addons-Texture-Backport-1.20.1-v1.2.8.zip`，放入 `resourcepacks` 并启用。
 2. 从 [AE2 Light UI Compat 1.2.8](https://github.com/yxchen-leo/AE2-Light-UI-Compat/releases/tag/v1.2.8) 下载配套 JAR，放入 `mods`。
 3. 移除旧版 JAR，停用旧版合并包及两个来源包，重启客户端。
 
@@ -27,6 +30,10 @@ v1.2.1 起由已安装模组提供 GuideME 手册；v1.2.2 仅为 ExpandedAE 的
 本仓库保存合并资源包的可编辑文件。GUI 主要来自 AE-Light-UI，量子计算机世界材质与效果结合 AE2LightMode，并包含部分高版本物品材质、模型与兼容修正。它不是全部高版本资源的完整移植，差异见各版本核对报告。
 
 ## 构建与验证
+
+[![文档导航](https://img.shields.io/badge/Docs-Index-236886?style=flat-square)](docs/README.zh-CN.md "文档导航")
+[![打包与完整性检查](https://img.shields.io/badge/Docs-Integrity-236886?style=flat-square)](docs/project-integrity.md "打包与完整性检查")
+[![反馈问题与查看现有议题](https://img.shields.io/badge/GitHub-Issues-565f72?style=flat-square)](https://github.com/yxchen-leo/AE2-Addons-Texture-Backport/issues "反馈问题与查看现有议题")
 
 运行 `python package.py --check`，检查文件清单及 SHA-256 来源记录、资源路径、JSON/元数据（包含重复键）、PNG 块校验和及压缩数据，不生成 ZIP。主动修改资源时，也应同步更新 `file-provenance.json` 及相应来源记录。
 
@@ -48,6 +55,9 @@ v1.2.1 起由已安装模组提供 GuideME 手册；v1.2.2 仅为 ExpandedAE 的
 ZIP 只包含 `pack/` 中的内容。`dist/`、日志和编辑器缓存属于本地产物，不提交到 Git。本地保留当前版本 ZIP，旧成品可从 GitHub Releases 下载。根目录 `CREDITS.txt` 指向资源包内完整的署名文件。
 
 ## 许可与署名
+
+[![再分发 · 待核对](https://img.shields.io/badge/Redistribution-Under_review-966300?style=flat-square)](docs/许可核对.md "再分发 · 待核对")
+[![署名 · 来源](https://img.shields.io/badge/Credits-Sources-236886?style=flat-square)](pack/CREDITS.txt "署名 · 来源")
 
 仓库和发布页均公开可见。第三方素材的再分发许可仍在核对中，其中包括 AE2LightMode-1.20.1-V1.0.6 的素材。公开可下载不代表已取得再分发授权。详见[逐项核对记录](docs/许可核对.md)。
 
